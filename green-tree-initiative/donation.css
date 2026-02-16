@@ -1,0 +1,126 @@
+.donation-heading {
+    font: normal normal bold 28px/36px Helvetica;
+    letter-spacing: 0px;
+    color: #354463;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.donation-heading p {
+    margin: 0;
+    line-height: 1.1;
+}
+
+
+.middle-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 50px;
+    background-image: url("donationimage.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.donation-slogan {
+    text-align: center;
+    font: normal normal normal 32px/46px "Flood Std";
+    letter-spacing: 0px;
+    color: white;
+}
+
+
+@media (min-width: 1024px) {
+
+    .middle-section {
+        flex-direction: row;
+        justify-content: space-evenly;
+        align-items: flex-start;
+    }
+
+    .donation-slogan {
+        order: 1;
+        width: 30%;
+        font: normal normal normal 72px/76px Flood Std;
+    }
+
+    .panel {
+        order: 0;
+        width: 40%;
+    }
+}
+
+.footer {
+    background: #ffffff;
+    padding: 80px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    color: #354463;
+}
+
+.footer-heading {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-contact,
+.footer-follow,
+.footer-learn-more {
+    max-width: 220px;
+}
+
+.contact-heading,
+.follow-heading,
+.learn-more-heading {
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.footer a {
+    display: block;
+    text-decoration: none;
+    color: #354463;
+    margin: 4px 0;
+}
+
+.footer-slogan {
+    font-family: "Flood Std";
+    font-size: 40px;
+    font-weight: bold;
+    color: #354463;
+    max-width: 200px;
+    text-align: right;
+}
+
+
+
+@media (max-width: 600px) {
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px 20px;
+        padding: 40px 20px;
+        color: #354463;
+    }
+
+    .footer>div {
+        text-align: left;
+    }
+    .footer-slogan {
+        grid-column: 2 / 3;
+        text-align: right;
+        margin-left: auto;
+    }
+}
